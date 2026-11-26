@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joyce Megne Fokwa | Developer Portfolio</title>
+    <title>Joyce Megne Fokwa | Software Developer</title>
 
     <style>
         * {
@@ -21,13 +21,13 @@
         body {
             background: #f5f7fa;
             color: #243047;
-            line-height: 1.6;
+            line-height: 1.7;
         }
 
         header {
             background: #172b4d;
             color: white;
-            padding: 25px 8%;
+            padding: 20px 8%;
         }
 
         nav {
@@ -38,10 +38,18 @@
             gap: 15px;
         }
 
+        nav h2 {
+            color: white;
+        }
+
         nav a {
             color: white;
             text-decoration: none;
             margin-left: 18px;
+        }
+
+        nav a:hover {
+            color: #79d4e8;
         }
 
         section {
@@ -49,18 +57,26 @@
         }
 
         .hero {
-            background: #e6edf7;
-            padding: 100px 10%;
+            background: linear-gradient(135deg, #e6edf7, #d6e8f3);
+            padding: 110px 10%;
             text-align: center;
         }
 
         .hero h1 {
-            font-size: 38px;
+            font-size: 42px;
             color: #172b4d;
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            font-size: 22px;
+            color: #176b87;
+            margin-bottom: 15px;
         }
 
         .hero p {
-            margin: 15px 0;
+            max-width: 750px;
+            margin: 12px auto;
         }
 
         .button {
@@ -70,44 +86,73 @@
             padding: 12px 22px;
             border-radius: 5px;
             text-decoration: none;
-            margin-top: 15px;
+            margin: 15px 8px;
         }
 
-        h2 {
+        .button:hover {
+            background: #124f65;
+        }
+
+        h2.section-title {
             color: #176b87;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
+            font-size: 30px;
         }
 
-        .skills, .projects {
+        .skills, .projects, .experience {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 22px;
         }
 
         .card {
             background: white;
-            padding: 22px;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px #00000012;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000010;
         }
 
         .card h3 {
-            margin-bottom: 10px;
             color: #172b4d;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            margin-bottom: 10px;
         }
 
         .card a {
             color: #176b87;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        .education-item {
+            margin-bottom: 20px;
+        }
+
+        .contact-links a {
+            color: #176b87;
+            text-decoration: none;
         }
 
         footer {
             background: #172b4d;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 25px;
         }
 
-        @media (max-width: 600px) {
+        @media (max-width: 700px) {
             nav {
                 flex-direction: column;
             }
@@ -116,8 +161,16 @@
                 margin: 5px;
             }
 
+            .hero {
+                padding: 75px 7%;
+            }
+
             .hero h1 {
-                font-size: 29px;
+                font-size: 30px;
+            }
+
+            section {
+                padding: 45px 7%;
             }
         }
     </style>
@@ -128,10 +181,13 @@
 <header>
     <nav>
         <h2>Joyce | Portfolio</h2>
+
         <div>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
             <a href="#contact">Contact</a>
         </div>
     </nav>
@@ -139,130 +195,317 @@
 
 <section class="hero">
     <h1>Hello, I'm Joyce Megne Fokwa</h1>
-    <p>Computer Programming Student | Aspiring Software Developer</p>
-    <p>I enjoy building applications, working with databases
-       and learning new technologies.</p>
-    <a class="button" href="#projects">Explore My Projects</a>
+
+    <h2>Software Developer | Data Analyst</h2>
+
+    <p>
+        Computer Programming student at LaSalle College
+        in Montreal, Canada.
+    </p>
+
+    <p>
+        I build applications, work with databases and transform
+        data into meaningful insights. I enjoy solving problems,
+        exploring technology and developing practical solutions.
+    </p>
+
+    <a class="button" href="#projects">View My Projects</a>
+
+    <a class="button" href="#contact">Contact Me</a>
 </section>
 
 <section id="about">
-    <h2>About Me</h2>
+    <h2 class="section-title">About Me</h2>
+
     <p>
-        I am a Computer Programming student at LaSalle College
-        in Montreal, Canada. I am developing my skills in software
-        development, web development, databases and mobile
-        application development.
+        I am a third-year Computer Programming student at LaSalle
+        College in Montreal, passionate about software development,
+        data analytics and technology.
     </p>
+
     <p>
-        I enjoy solving problems, learning new technologies
-        and turning ideas into practical applications.
+        Through academic and personal projects, I have developed
+        hands-on experience with C#, Java, PHP, SQL, web development,
+        relational databases and Power BI.
+    </p>
+
+    <p>
+        I enjoy solving problems, learning new technologies and
+        building practical solutions. I am currently seeking
+        internship opportunities where I can apply my technical
+        skills, learn from experienced professionals and contribute
+        to real-world projects.
     </p>
 </section>
 
 <section id="skills">
-    <h2>Technical Skills</h2>
+    <h2 class="section-title">Technical Skills</h2>
+
     <div class="skills">
+
         <div class="card">
-            <h3>Programming</h3>
-            <p>C#, Java, PHP, Swift, JavaScript</p>
+            <h3>Programming Languages</h3>
+            <p>C#, Java, PHP, JavaScript, Swift, SQL</p>
         </div>
 
         <div class="card">
             <h3>Web Development</h3>
-            <p>HTML, CSS, JavaScript, PHP</p>
+            <p>HTML5, CSS3, JavaScript, PHP, ASP.NET MVC</p>
         </div>
 
         <div class="card">
-            <h3>Databases</h3>
-            <p>SQL Server, MySQL, Oracle, SQL</p>
+            <h3>Database Management</h3>
+            <p>SQL Server, MySQL, MariaDB, Oracle, T-SQL, PL/SQL</p>
         </div>
 
         <div class="card">
-            <h3>Tools</h3>
-            <p>Visual Studio, VS Code, Android Studio,
-               Eclipse, Git, GitHub</p>
+            <h3>Data Analytics</h3>
+            <p>Power BI, DAX, dashboards, KPIs, data visualization</p>
         </div>
+
+        <div class="card">
+            <h3>Development Concepts</h3>
+            <p>MVC Architecture, CRUD, Repository Pattern,
+               relational database design</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools & Platforms</h3>
+            <p>Visual Studio, VS Code, Eclipse, Android Studio,
+               Git, GitHub, SSMS, Oracle SQL Developer</p>
+        </div>
+
     </div>
 </section>
 
 <section id="projects">
-    <h2>My Projects</h2>
+    <h2 class="section-title">Featured Projects</h2>
+
     <div class="projects">
 
-        
-<div class="card">
-    <h3>Student Management System</h3>
-
-    <p>
-        A C# MVC application developed to manage student
-        information. The project uses models, controllers
-        and views to organize the application.
-    </p>
-
-    <p><strong>Technologies:</strong> C#, ASP.NET MVC</p>
-
-    <a href="https://github.com/joycefokwa?tab=repositories"
-       target="_blank">
-        View on GitHub
-    </a>
-</div>
-
-
         <div class="card">
-            <h3>BookStore Application</h3>
+            <h3>Student Management System</h3>
+
             <p>
-                An application developed to manage book and
-                author information.
+                A web application developed to manage student
+                information using the Model-View-Controller
+                architecture.
             </p>
-            <p><strong>Technologies:</strong> C#, SQL Server</p>
-            <a href="#">View Project</a>
+
+            <p>
+                The application implements student management
+                functionalities using models, controllers,
+                views and database integration.
+            </p>
+
+            <p><strong>Technologies:</strong> C#, ASP.NET MVC, SQL Server</p>
+
+            <a class="project-link"
+               href="https://github.com/joycefokwa/StudentManagement"
+               target="_blank">
+                View Source Code
+            </a>
         </div>
 
         <div class="card">
-            <h3>BookSwap Android App</h3>
+            <h3>BookStore Application</h3>
+
             <p>
-                A group project focused on exchanging and
-                sharing used books.
+                An ASP.NET MVC application designed to manage
+                books and authors. The project uses application
+                components including models, repositories,
+                controllers and views.
             </p>
+
+            <p><strong>Technologies:</strong> C#, ASP.NET MVC, SQL Server</p>
+
+            <a class="project-link"
+               href="https://github.com/joycefokwa/BookStoreApp"
+               target="_blank">
+                View Source Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Retail Sales Dashboard</h3>
+
+            <p>
+                A Power BI data analysis project focused on
+                exploring retail sales data, creating KPIs
+                and visualizing business performance and trends.
+            </p>
+
+            <p><strong>Technologies:</strong> Power BI, DAX, Data Visualization</p>
+
+            <a class="project-link"
+               href="https://github.com/joycefokwa/powerbi-retail-dashboard"
+               target="_blank">
+                View Project
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>PHP Client Data Application</h3>
+
+            <p>
+                A PHP and MySQL project that consumes JSON data
+                from a web service, retrieves client information
+                and works with a database.
+            </p>
+
+            <p><strong>Technologies:</strong> PHP, MySQL, JSON</p>
+
+            <a class="project-link"
+               href="https://github.com/joycefokwa/PrjWeek7Json"
+               target="_blank">
+                View Source Code
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>BookSwap Android Application</h3>
+
+            <p>
+                An academic group project focused on sharing
+                and exchanging used books through a mobile
+                application.
+            </p>
+
             <p><strong>Technologies:</strong> Android Studio, Kotlin</p>
-            <a href="#">View Project</a>
         </div>
 
         <div class="card">
             <h3>iOS Calculator</h3>
+
             <p>
-                A calculator application developed while
-                practising Swift and SwiftUI.
+                A mobile calculator application developed
+                while practising iOS development and
+                user interface design.
             </p>
+
             <p><strong>Technologies:</strong> Swift, SwiftUI</p>
-            <a href="#">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Professional Experience</h2>
+
+    <div class="experience">
+
+        <div class="card">
+            <h3>Patient Care Attendant</h3>
+
+            <p><strong>Les Pavillons LaSalle</strong></p>
+
+            <p>Montreal, Canada</p>
+
+            <p>
+                Provide daily care and support to approximately
+                15 residents while demonstrating teamwork,
+                communication, organization and responsibility.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Receptionist</h3>
+
+            <p><strong>Cabinet Ma Vie au Canada</strong></p>
+
+            <p>Yaounde, Cameroon</p>
+
+            <p>
+                Assisted clients with inquiries, handled
+                communications, directed requests and
+                supported daily administrative activities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Community Manager & Business Operations</h3>
+
+            <p><strong>JMF Art Store</strong></p>
+
+            <p>Yaounde, Cameroon</p>
+
+            <p>
+                Managed customer interactions, supported
+                promotional activities, followed up on sales
+                and assisted with business operations.
+            </p>
         </div>
 
     </div>
 </section>
 
 <section id="education">
-    <h2>Education</h2>
-    <div class="card">
-        <h3>LaSalle College – Montreal</h3>
-        <p>DEC in Computer Programming</p>
-        <p>Expected graduation: May 2027</p>
+    <h2 class="section-title">Education & Certifications</h2>
+
+    <div class="card education-item">
+        <h3>LaSalle College</h3>
+
+        <p><strong>DEC in Computer Programming</strong></p>
+
+        <p>Montreal, Canada</p>
+
+        <p>Expected Graduation: May 2027</p>
+    </div>
+
+    <div class="card education-item">
+        <h3>Analytics Benchmark</h3>
+
+        <p><strong>Power BI Certification</strong></p>
+
+        <p>2026</p>
+    </div>
+
+    <div class="card education-item">
+        <h3>Quest International Institute</h3>
+
+        <p><strong>Certificate in Business Management</strong></p>
+
+        <p>2021–2022</p>
     </div>
 </section>
 
 <section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: jofokwa@gmail.com</p>
-    <p>GitHub: <a href="https://github.com/joycefokwa">
-        github.com/joycefokwa</a></p>
-    <p>LinkedIn:
-        <a href="https://www.linkedin.com/in/joyce-megne-fokwa">
-        My LinkedIn Profile</a>
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p>
+        I am open to internship opportunities,
+        collaboration and learning experiences in software
+        development, data analytics and technology.
     </p>
+
+    <div class="contact-links">
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:jofokwa@gmail.com">jofokwa@gmail.com</a>
+        </p>
+
+        <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/joycefokwa"
+               target="_blank">
+                github.com/joycefokwa
+            </a>
+        </p>
+
+        <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/joyce-megne-fokwa"
+               target="_blank">
+                LinkedIn Profile
+            </a>
+        </p>
+
+    </div>
 </section>
 
 <footer>
-    <p>© 2026 Joyce Megne Fokwa | Developer Portfolio</p>
+    <p>© 2026 Joyce Megne Fokwa | Software Developer Portfolio</p>
 </footer>
 
 </body>
